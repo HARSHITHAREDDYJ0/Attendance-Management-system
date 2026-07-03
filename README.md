@@ -245,4 +245,3 @@ For questions or support, please open an issue on GitHub.
 
 ⭐ **Star this repository if you find it helpful!**
 
-Made with ❤️ by [Harshitha Reddy J](https://github.com/HARSHITHAREDDYJ0)
